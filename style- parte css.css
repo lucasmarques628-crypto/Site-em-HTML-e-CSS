@@ -1,0 +1,109 @@
+/* =======================================
+   RESET BÁSICO
+   ======================================= */
+
+/* O * significa "todos os elementos do site" */
+/* Isso garante que todo elemento comece sem margem ou padding padrão do navegador */
+* {
+  margin: 0;           /* Remove qualquer espaço externo que o navegador coloca por padrão */
+  padding: 0;          /* Remove qualquer espaço interno que o navegador coloca por padrão */
+  box-sizing: border-box; /* Faz com que largura e altura incluam padding e borda, evitando que o layout quebre */
+}
+
+/* =======================================
+   ESTILO DO BODY (CORPO DO SITE)
+   ======================================= */
+body {
+  font-family: 'Arial', sans-serif; /* Define a fonte do texto principal do site */
+  line-height: 1.6;                  /* Define a altura das linhas para que o texto não fique apertado */
+  background-color: #f9f9f9;         /* Cor de fundo clara e suave, agradável aos olhos */
+  color: #333;                        /* Cor do texto principal, cinza escuro para boa leitura */
+}
+
+/* =======================================
+   CABEÇALHO (HEADER)
+   ======================================= */
+header {
+  text-align: center;         /* Centraliza todo o conteúdo do cabeçalho (texto e imagem) */
+  background-color: #2200fe; /* Cor de fundo azul para o topo do site */
+  color: white;               /* Cor do texto dentro do cabeçalho */
+  padding: 2rem 1rem;         /* Espaçamento interno: 2rem em cima e embaixo, 1rem nas laterais */
+}
+
+/* Imagem de perfil dentro do cabeçalho */
+.perfil {
+  width: 150px;        /* Define a largura da imagem em pixels */
+  height: auto;        /* Mantém a proporção da imagem, ajustando a altura automaticamente */
+  border-radius: 50%;  /* Deixa a imagem completamente redonda, como um círculo */
+  margin-bottom: 1rem; /* Cria um espaço abaixo da imagem para o texto não encostar */
+}
+
+/* =======================================
+   MENU DE NAVEGAÇÃO (NAV)
+   ======================================= */
+nav {
+  display: flex;               /* Faz os links ficarem em linha, lado a lado */
+  justify-content: center;     /* Centraliza os links horizontalmente */
+  gap: 2rem;                   /* Espaçamento de 2rem entre cada link */
+  background-color: #2200ff;   /* Cor de fundo do menu, mais escura que o header */
+  padding: 1rem 0;             /* Espaçamento interno em cima e embaixo */
+}
+
+/* Estilo dos links do menu */
+nav a {
+  color: white;               /* Cor do texto dos links */
+  text-decoration: none;      /* Remove o sublinhado padrão dos links */
+  font-weight: bold;          /* Deixa o texto mais chamativo, em negrito */
+}
+
+/* Efeito visual quando o mouse passa sobre o link */
+nav a:hover {
+  text-decoration: underline; /* Sublinha o link ao passar o mouse, mostrando que é clicável */
+}
+
+/* =======================================
+   SEÇÕES DO SITE (SOBRE, SERVIÇOS, CONTATO)
+   ======================================= */
+section {
+  padding: 2rem 1rem;      /* Espaçamento interno: 2rem em cima/baixo e 1rem nas laterais */
+  max-width: 800px;        /* Limita a largura máxima da seção para facilitar leitura */
+  margin: auto;            /* Centraliza a seção na página */
+}
+
+/* Títulos das seções */
+section h2 {
+  color: #00aaff;          /* Cor azul ciano para os títulos das seções, combinando com o cabeçalho */
+  margin-bottom: 1rem;     /* Espaço entre o título e o conteúdo abaixo */
+}
+
+/* Listas de serviços */
+ul {
+  list-style-type: disc;   /* Define que cada item da lista terá uma bolinha na frente */
+  margin-left: 2rem;       /* Afasta a lista da borda esquerda para não ficar colada */
+}
+
+/* =======================================
+   RODAPÉ (FOOTER)
+   ======================================= */
+footer {
+  text-align: center;      /* Centraliza o texto do rodapé */
+  background-color: #eee;  /* Cor de fundo clara para diferenciar do conteúdo principal */
+  padding: 1rem;           /* Espaçamento interno para que o texto não fique grudado nas bordas */
+  margin-top: 2rem;        /* Espaço acima do rodapé para separar do conteúdo anterior */
+}
+/* =====================================
+   ÍCONES DE REDES SOCIAIS
+   ===================================== */
+
+/* Classe aplicada a todas as imagens de ícones */
+.icon {
+  width: 40px;              /* Define a largura do ícone em pixels */
+  height: auto;             /* Mantém a proporção da imagem automaticamente */
+  margin-right: 10px;       /* Cria espaço entre os ícones para não ficarem colados */
+  transition: transform 0.3s; /* Faz a animação suave quando o ícone aumentar ao passar o mouse */
+}
+
+/* Efeito visual quando o mouse passa sobre o ícone */
+.icon:hover {
+  transform: scale(1.1);    /* Aumenta levemente o ícone para indicar que é clicável */
+}
